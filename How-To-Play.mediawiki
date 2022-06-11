@@ -1,5 +1,4 @@
-===Starting position===
-[[File:Draughts.svg|thumb|upright=1.0|The starting setup; Red moves first.]]
+=Starting position=
 Each player starts with 12 men on the dark squares of the three rows closest to that player's side. The row closest to each player is called the ''kings row'' or ''crownhead''. The player with the red pieces moves first. Then turns alternate.
 
 =Move rules=
