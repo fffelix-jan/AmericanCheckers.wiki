@@ -1,0 +1,1 @@
+This wiki contains information on how to play the American Checkers game.
